@@ -1,0 +1,85 @@
+name: Publish Padrón .Net
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository and download Git LFS files
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Verify real video files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git lfs pull
+
+          for file in \
+            "Video/ADM.mp4" \
+            "Video/CURSO.mp4" \
+            "Video/DESIGN.mp4" \
+            "Video/IA.mp4" \
+            "Video/IDC.mp4" \
+            "Video/Introducao.mp4" \
+            "Video/TI.mp4"
+          do
+            test -s "$file"
+            if head -c 200 "$file" | grep -q "git-lfs.github.com/spec"; then
+              echo "ERRO: $file ainda é apenas um ponteiro Git LFS."
+              exit 1
+            fi
+            echo "OK: $file ($(du -h "$file" | cut -f1))"
+          done
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare website files
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site
+          rsync -a \
+            --exclude='/.git/' \
+            --exclude='/.github/' \
+            --exclude='/.vercel/' \
+            --exclude='/_site/' \
+            ./ _site/
+          touch _site/.nojekyll
+
+          SIZE=$(du -sb _site | cut -f1)
+          echo "Tamanho total do site: $((SIZE / 1024 / 1024)) MB"
+          if [ "$SIZE" -ge 1000000000 ]; then
+            echo "ERRO: o site excede o limite de 1 GB do GitHub Pages."
+            exit 1
+          fi
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
