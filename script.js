@@ -26,142 +26,142 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   // =========================================================
-  // CONFIGURAÇÃO DAS 6 DIVISÕES
+  // CONFIGURAÇÃO DAS 6 DIVISÕES (IMAGENS NO LUGAR DOS VÍDEOS)
   // =========================================================
   const PORTFOLIOS = [
-      {
-        id: 'ti',
-        short: 'TI',
-        code: 'SYS.PN-01',
-        index: '01 / 06',
-        title: 'TI',
-        tagline: 'TECNOLOGIA. DESENVOLVIMENTO. SISTEMAS.',
-        colors: { light: '#67e8f9', base: '#0284c7', dark: '#041326' },
-        description:
-          'Desenvolvimento web full-stack, arquitetura de sistemas, bancos de dados relacionais e soluções digitais construídas com foco em performance e escalabilidade.',
-        specs: [
-          { icon: 'code-2', text: 'Desenvolvimento Web Full-Stack' },
-          { icon: 'cpu', text: 'Arquitetura de Sistemas & APIs' },
-          { icon: 'database', text: 'Banco de Dados Relacionais (SQL)' },
-          { icon: 'git-merge', text: 'Integração de Sistemas & APIs' }
-        ],
-        videoSrc: 'Video/TI.mp4',
-        link: '#social',
-        keywords: ['ti', 'site', 'web', 'sistema', 'sistemas', 'codigo', 'código', 'programacao', 'programação', 'software', 'app', 'banco', 'dados', 'fullstack', 'api', 'backend', 'frontend'],
-        agentDetailedReply:
-          'Entendi perfeitamente. Se o seu foco envolve desenvolvimento de sites, sistemas web sob medida, APIs ou estruturação de bancos de dados, a Divisão TI concentra toda a minha engenharia de software voltada para performance, código limpo e escalabilidade. Posso abrir essa divisão agora para você conferir os detalhes técnicos.'
-      },
-      {
-        id: 'ia',
-        short: 'IA',
-        code: 'SYS.PN-02',
-        index: '02 / 06',
-        title: 'IA',
-        tagline: 'INTELIGÊNCIA ARTIFICIAL. AUTOMAÇÃO. FLUXOS.',
-        colors: { light: '#fda4af', base: '#e11d48', dark: '#26040d' },
-        description:
-          'Aplicação estratégica de Inteligência Artificial, engenharia de prompts, agentes especializados e automação de fluxos operacionais.',
-        specs: [
-          { icon: 'bot', text: 'Agentes Especializados e Assistentes' },
-          { icon: 'sparkles', text: 'Engenharia de Prompts & Contexto' },
-          { icon: 'workflow', text: 'Automação de Processos Digitais' },
-          { icon: 'bar-chart-2', text: 'Análise Preditiva e Dados' }
-        ],
-        videoSrc: 'Video/IA.mp4',
-        link: '#social',
-        keywords: ['ia', 'inteligencia', 'inteligência', 'artificial', 'automacao', 'automação', 'agente', 'bot', 'prompt', 'chatbot', 'modelo', 'fluxo'],
-        agentDetailedReply:
-          'Ótima escolha. Na Divisão IA eu reúno projetos e arquiteturas baseadas em agentes especializados, engenharia de contexto/prompts e automação inteligente de fluxos digitais para reduzir tarefas manuais e acelerar decisões. Clique abaixo para explorar como aplico IA na prática.'
-      },
-      {
-        id: 'adm',
-        short: 'ADM',
-        code: 'SYS.PN-03',
-        index: '03 / 06',
-        title: 'ADM',
-        tagline: 'ADMINISTRAÇÃO. ORGANIZAÇÃO. GESTÃO.',
-        colors: { light: '#fde047', base: '#d97706', dark: '#241702' },
-        description:
-          'Diagnóstico organizacional, padronização de processos, análise estratégica e estruturação de operações digitais orientadas a resultados.',
-        specs: [
-          { icon: 'trending-up', text: 'Planejamento Estratégico & Diagnóstico' },
-          { icon: 'clipboard-check', text: 'Padronização de Processos e Rotinas' },
-          { icon: 'pie-chart', text: 'Indicadores, Custos e Precificação' },
-          { icon: 'briefcase', text: 'Estruturação de Operações Digitais' }
-        ],
-        videoSrc: 'Video/ADM.mp4',
-        link: '#social',
-        keywords: ['adm', 'administracao', 'administração', 'gestao', 'gestão', 'negocio', 'negócio', 'empresa', 'processos', 'estrategia', 'estratégia', 'financeiro', 'precificacao', 'precificação', 'organizacao', 'organização'],
-        agentDetailedReply:
-          'Para estruturar rotinas, organizar processos operacionais, definir precificação ou melhorar a gestão estratégica de um projeto, a Divisão ADM é o caminho mais indicado. Ela conecta visão administrativa com eficiência digital para dar previsibilidade ao negócio.'
-      },
-      {
-        id: 'identity',
-        short: 'IDENTITY',
-        code: 'SYS.PN-04',
-        index: '04 / 06',
-        title: 'IDENTITY CREATOR',
-        tagline: 'IDENTIDADE VISUAL. MARCAS. CRIATIVIDADE.',
-        colors: { light: '#6ee7b7', base: '#059669', dark: '#021f13' },
-        description:
-          'Criação de identidades visuais completas, logotipos vetoriais, sistemas cromáticos, brandboards e diretrizes de posicionamento de marca.',
-        specs: [
-          { icon: 'pen-tool', text: 'Logotipos, Símbolos e Vetorização' },
-          { icon: 'palette', text: 'Sistemas Cromáticos & Tipografia' },
-          { icon: 'book-open', text: 'Brandboards e Manuais de Marca' },
-          { icon: 'compass', text: 'Posicionamento Visual Estratégico' }
-        ],
-        videoSrc: 'Video/IDC.mp4',
-        link: '#social',
-        keywords: ['identidade', 'marca', 'logo', 'logotipo', 'visual', 'brand', 'branding', 'cores', 'paleta', 'identity', 'simbolo', 'símbolo', 'tipografia'],
-        agentDetailedReply:
-          'Construir uma presença forte começa pela identidade. Em Identity Creator, desenvolvo desde a concepção do logotipo e escolha tipográfica até paletas cromáticas e diretrizes completas de marca para que o projeto transmita profissionalismo e consistência.'
-      },
-      {
-        id: 'design',
-        short: 'DESIGN',
-        code: 'SYS.PN-05',
-        index: '05 / 06',
-        title: 'DESIGN',
-        tagline: 'UI/UX. WEB DESIGN. EXPERIÊNCIAS.',
-        colors: { light: '#d8b4fe', base: '#7c3aed', dark: '#170629' },
-        description:
-          'Design de interfaces modernas, arquitetura de informação, sistemas visuais responsivos e microinterações com foco na experiência do usuário.',
-        specs: [
-          { icon: 'layout', text: 'UI Design & Interfaces Futuristas' },
-          { icon: 'mouse-pointer-click', text: 'UX Research & Arquitetura de Fluxo' },
-          { icon: 'smartphone', text: 'Design Responsivo Multiplataforma' },
-          { icon: 'wand-2', text: 'Prototipagem & Design Systems' }
-        ],
-        videoSrc: 'Video/DESIGN.mp4',
-        link: '#social',
-        keywords: ['design', 'ui', 'ux', 'interface', 'layout', 'webdesign', 'web design', 'prototipo', 'protótipo', 'experiencia', 'experiência', 'tela', 'visual'],
-        agentDetailedReply:
-          'Se você busca direção estética, arquitetura de interface (UI) ou melhoria na jornada de navegação (UX), a Divisão Design reúne minhas soluções visuais responsivas, protótipos interativos e sistemas de design pensados para engajar o usuário.'
-      },
-      {
-        id: 'cursos',
-        short: 'CURSOS',
-        code: 'SYS.PN-06',
-        index: '06 / 06',
-        title: 'CURSOS E INSTITUIÇÕES',
-        tagline: 'CONHECIMENTO. EDUCAÇÃO. FORMAÇÃO.',
-        colors: { light: '#f8fafc', base: '#94a3b8', dark: '#0f1217' },
-        description:
-          'Trajetória técnica e acadêmica reunindo formações em Desenvolvimento de Sistemas, Administração, Web Design, Programação e certificações complementares.',
-        specs: [
-          { icon: 'graduation-cap', text: 'Técnico em Desenvolvimento de Sistemas' },
-          { icon: 'award', text: 'Técnico em Administração' },
-          { icon: 'monitor', text: 'Formação em Web Design & Programação' },
-          { icon: 'book-marked', text: 'Certificações em Tecnologia e Gestão' }
-        ],
-        videoSrc: 'Video/CURSO.mp4',
-        link: '#social',
-        keywords: ['curso', 'cursos', 'instituicao', 'instituição', 'instituicoes', 'formacao', 'formação', 'certificado', 'estudo', 'senac', 'tecnico', 'técnico', 'curriculo', 'currículo', 'habilidades'],
-        agentDetailedReply:
-          'Na divisão Cursos e Instituições você encontra a base técnica que sustenta todo o ecossistema Padrón .Net — incluindo minhas formações técnicas em Desenvolvimento de Sistemas, Administração, Web Design e especializações contínuas em tecnologia e dados.'
-      }
-    ];
+    {
+      id: 'ti',
+      short: 'TI',
+      code: 'SYS.PN-01',
+      index: '01 / 06',
+      title: 'TI',
+      tagline: 'TECNOLOGIA. DESENVOLVIMENTO. SISTEMAS.',
+      colors: { light: '#67e8f9', base: '#0284c7', dark: '#041326' },
+      description:
+        'Desenvolvimento web full-stack, arquitetura de sistemas, bancos de dados relacionais e soluções digitais construídas com foco em performance e escalabilidade.',
+      specs: [
+        { icon: 'code-2', text: 'Desenvolvimento Web Full-Stack' },
+        { icon: 'cpu', text: 'Arquitetura de Sistemas & APIs' },
+        { icon: 'database', text: 'Banco de Dados Relacionais (SQL)' },
+        { icon: 'git-merge', text: 'Integração de Sistemas & APIs' }
+      ],
+      imageSrc: 'DivisaoImagens/ALYZ.jpeg',
+      link: '#social',
+      keywords: ['ti', 'site', 'web', 'sistema', 'sistemas', 'codigo', 'código', 'programacao', 'programação', 'software', 'app', 'banco', 'dados', 'fullstack', 'api', 'backend', 'frontend'],
+      agentDetailedReply:
+        'Entendi perfeitamente. Se o seu foco envolve desenvolvimento de sites, sistemas web sob medida, APIs ou estruturação de bancos de dados, a Divisão TI concentra toda a minha engenharia de software voltada para performance, código limpo e escalabilidade. Posso abrir essa divisão agora para você conferir os detalhes técnicos.'
+    },
+    {
+      id: 'ia',
+      short: 'IA',
+      code: 'SYS.PN-02',
+      index: '02 / 06',
+      title: 'IA',
+      tagline: 'INTELIGÊNCIA ARTIFICIAL. AUTOMAÇÃO. FLUXOS.',
+      colors: { light: '#fda4af', base: '#e11d48', dark: '#26040d' },
+      description:
+        'Aplicação estratégica de Inteligência Artificial, engenharia de prompts, agentes especializados e automação de fluxos operacionais.',
+      specs: [
+        { icon: 'bot', text: 'Agentes Especializados e Assistentes' },
+        { icon: 'sparkles', text: 'Engenharia de Prompts & Contexto' },
+        { icon: 'workflow', text: 'Automação de Processos Digitais' },
+        { icon: 'bar-chart-2', text: 'Análise Preditiva e Dados' }
+      ],
+      imageSrc: 'DivisaoImagens/SYRZ.jpeg',
+      link: '#social',
+      keywords: ['ia', 'inteligencia', 'inteligência', 'artificial', 'automacao', 'automação', 'agente', 'bot', 'prompt', 'chatbot', 'modelo', 'fluxo'],
+      agentDetailedReply:
+        'Ótima escolha. Na Divisão IA eu reúno projetos e arquiteturas baseadas em agentes especializados, engenharia de contexto/prompts e automação inteligente de fluxos digitais para reduzir tarefas manuais e acelerar decisões. Clique abaixo para explorar como aplico IA na prática.'
+    },
+    {
+      id: 'adm',
+      short: 'ADM',
+      code: 'SYS.PN-03',
+      index: '03 / 06',
+      title: 'ADM',
+      tagline: 'ADMINISTRAÇÃO. ORGANIZAÇÃO. GESTÃO.',
+      colors: { light: '#fde047', base: '#d97706', dark: '#241702' },
+      description:
+        'Diagnóstico organizacional, padronização de processos, análise estratégica e estruturação de operações digitais orientadas a resultados.',
+      specs: [
+        { icon: 'trending-up', text: 'Planejamento Estratégico & Diagnóstico' },
+        { icon: 'clipboard-check', text: 'Padronização de Processos e Rotinas' },
+        { icon: 'pie-chart', text: 'Indicadores, Custos e Precificação' },
+        { icon: 'briefcase', text: 'Estruturação de Operações Digitais' }
+      ],
+      imageSrc: 'DivisaoImagens/LYNX.jpeg',
+      link: '#social',
+      keywords: ['adm', 'administracao', 'administração', 'gestao', 'gestão', 'negocio', 'negócio', 'empresa', 'processos', 'estrategia', 'estratégia', 'financeiro', 'precificacao', 'precificação', 'organizacao', 'organização'],
+      agentDetailedReply:
+        'Para estruturar rotinas, organizar processos operacionais, definir precificação ou melhorar a gestão estratégica de um projeto, a Divisão ADM é o caminho mais indicado. Ela conecta visão administrativa com eficiência digital para dar previsibilidade ao negócio.'
+    },
+    {
+      id: 'identity',
+      short: 'IDENTITY',
+      code: 'SYS.PN-04',
+      index: '04 / 06',
+      title: 'IDENTITY CREATOR',
+      tagline: 'IDENTIDADE VISUAL. MARCAS. CRIATIVIDADE.',
+      colors: { light: '#6ee7b7', base: '#059669', dark: '#021f13' },
+      description:
+        'Criação de identidades visuais completas, logotipos vetoriais, sistemas cromáticos, brandboards e diretrizes de posicionamento de marca.',
+      specs: [
+        { icon: 'pen-tool', text: 'Logotipos, Símbolos e Vetorização' },
+        { icon: 'palette', text: 'Sistemas Cromáticos & Tipografia' },
+        { icon: 'book-open', text: 'Brandboards e Manuais de Marca' },
+        { icon: 'compass', text: 'Posicionamento Visual Estratégico' }
+      ],
+      imageSrc: 'DivisaoImagens/YRAZ.jpeg',
+      link: '#social',
+      keywords: ['identidade', 'marca', 'logo', 'logotipo', 'visual', 'brand', 'branding', 'cores', 'paleta', 'identity', 'simbolo', 'símbolo', 'tipografia'],
+      agentDetailedReply:
+        'Construir uma presença forte começa pela identidade. Em Identity Creator, desenvolvo desde a concepção do logotipo e escolha tipográfica até paletas cromáticas e diretrizes completas de marca para que o projeto transmita profissionalismo e consistência.'
+    },
+    {
+      id: 'design',
+      short: 'DESIGN',
+      code: 'SYS.PN-05',
+      index: '05 / 06',
+      title: 'DESIGN',
+      tagline: 'UI/UX. WEB DESIGN. EXPERIÊNCIAS.',
+      colors: { light: '#d8b4fe', base: '#7c3aed', dark: '#170629' },
+      description:
+        'Design de interfaces modernas, arquitetura de informação, sistemas visuais responsivos e microinterações com foco na experiência do usuário.',
+      specs: [
+        { icon: 'layout', text: 'UI Design & Interfaces Futuristas' },
+        { icon: 'mouse-pointer-click', text: 'UX Research & Arquitetura de Fluxo' },
+        { icon: 'smartphone', text: 'Design Responsivo Multiplataforma' },
+        { icon: 'wand-2', text: 'Prototipagem & Design Systems' }
+      ],
+      imageSrc: 'DivisaoImagens/QUARK.jpeg',
+      link: '#social',
+      keywords: ['design', 'ui', 'ux', 'interface', 'layout', 'webdesign', 'web design', 'prototipo', 'protótipo', 'experiencia', 'experiência', 'tela', 'visual'],
+      agentDetailedReply:
+        'Se você busca direção estética, arquitetura de interface (UI) ou melhoria na jornada de navegação (UX), a Divisão Design reúne minhas soluções visuais responsivas, protótipos interativos e sistemas de design pensados para engajar o usuário.'
+    },
+    {
+      id: 'cursos',
+      short: 'CURSOS',
+      code: 'SYS.PN-06',
+      index: '06 / 06',
+      title: 'CURSOS E INSTITUIÇÕES',
+      tagline: 'CONHECIMENTO. EDUCAÇÃO. FORMAÇÃO.',
+      colors: { light: '#f8fafc', base: '#94a3b8', dark: '#0f1217' },
+      description:
+        'Trajetória técnica e acadêmica reunindo formações em Desenvolvimento de Sistemas, Administração, Web Design, Programação e certificações complementares.',
+      specs: [
+        { icon: 'graduation-cap', text: 'Técnico em Desenvolvimento de Sistemas' },
+        { icon: 'award', text: 'Técnico em Administração' },
+        { icon: 'monitor', text: 'Formação em Web Design & Programação' },
+        { icon: 'book-marked', text: 'Certificações em Tecnologia e Gestão' }
+      ],
+      imageSrc: 'DivisaoImagens/WYRZ.jpeg',
+      link: '#social',
+      keywords: ['curso', 'cursos', 'instituicao', 'instituição', 'instituicoes', 'formacao', 'formação', 'certificado', 'estudo', 'senac', 'tecnico', 'técnico', 'curriculo', 'currículo', 'habilidades'],
+      agentDetailedReply:
+        'Na divisão Cursos e Instituições você encontra a base técnica que sustenta todo o ecossistema Padrón .Net — incluindo minhas formações técnicas em Desenvolvimento de Sistemas, Administração, Web Design e especializações contínuas em tecnologia e dados.'
+    }
+  ];
 
   // =========================================================
   // 0. VÍDEO DE INTRODUÇÃO (10 SEGUNDOS + DISSOLUÇÃO SUAVE)
@@ -222,6 +222,7 @@ document.addEventListener('DOMContentLoaded', () => {
     introVideo.addEventListener('error', finishIntro);
 
     const playPromise = introVideo.play();
+
     if (playPromise && typeof playPromise.catch === 'function') {
       playPromise.catch(() => {
         finishIntro();
@@ -231,12 +232,16 @@ document.addEventListener('DOMContentLoaded', () => {
     introSkipBtn?.addEventListener('click', finishIntro);
   } else {
     document.documentElement.classList.remove('is-booting');
-    if (introLoader) introLoader.classList.add('is-hidden');
+
+    if (introLoader) {
+      introLoader.classList.add('is-hidden');
+    }
+
     playHeroEntrance();
   }
 
   // =========================================================
-  // 1. CANVAS AMBIENTAL + PELÍCULAS LOCAIS INTERATIVAS
+  // 1. CANVAS AMBIENTAL + PARTÍCULAS LOCAIS INTERATIVAS
   // =========================================================
   function createParticleLayer(canvas, density = 1) {
     if (!canvas) return;
@@ -329,7 +334,10 @@ document.addEventListener('DOMContentLoaded', () => {
             next++
           ) {
             const other = particles[next];
-            const lineDistance = Math.hypot(particle.x - other.x, particle.y - other.y);
+            const lineDistance = Math.hypot(
+              particle.x - other.x,
+              particle.y - other.y
+            );
 
             if (lineDistance < 78) {
               context.beginPath();
@@ -354,6 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'pointermove',
       (event) => {
         const rect = canvas.getBoundingClientRect();
+
         localPointer.x = event.clientX - rect.left;
         localPointer.y = event.clientY - rect.top;
         localPointer.active = true;
@@ -385,6 +394,7 @@ document.addEventListener('DOMContentLoaded', () => {
         context.globalAlpha = 0.45;
         context.fill();
       });
+
       context.globalAlpha = 1;
     }
 
@@ -395,6 +405,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const globalCanvas = document.getElementById('bg-canvas');
+
   if (globalCanvas) {
     createParticleLayer(globalCanvas, 0.5);
   }
@@ -515,6 +526,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     const ctxData = SECTION_CONTEXT[id];
+
     if (ctxData) {
       railProgress.style.height = ctxData.progress;
 
@@ -530,7 +542,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================
   // 4. EXPANSÃO PROPORCIONAL DOS 6 PAINÉIS + ATALHOS 1..6
   // =========================================================
-  const panels = hasGSAP ? gsap.utils.toArray('.portfolio-panel') : Array.from(document.querySelectorAll('.portfolio-panel'));
+  const panels = hasGSAP
+    ? gsap.utils.toArray('.portfolio-panel')
+    : Array.from(document.querySelectorAll('.portfolio-panel'));
+
   const panelsContainer = document.getElementById('panels-container');
 
   const isDesktop = () => window.innerWidth > 960;
@@ -582,6 +597,7 @@ document.addEventListener('DOMContentLoaded', () => {
     panel.addEventListener('mouseenter', () => expandPanel(idx));
     panel.addEventListener('focus', () => expandPanel(idx));
     panel.addEventListener('click', () => openPortfolioModal(idx));
+
     panel.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
@@ -595,6 +611,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.hex-item').forEach((btn) => {
     btn.addEventListener('click', () => {
       const idx = Number(btn.dataset.index);
+
       document.getElementById('portfolios').scrollIntoView({ behavior: 'smooth' });
       setTimeout(() => expandPanel(idx), 550);
     });
@@ -602,9 +619,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (e) => {
     const activeTag = document.activeElement?.tagName;
+
     if (activeTag === 'INPUT' || activeTag === 'TEXTAREA') return;
 
     const num = Number(e.key);
+
     if (num >= 1 && num <= PORTFOLIOS.length) {
       openPortfolioModal(num - 1);
     }
@@ -635,6 +654,7 @@ document.addEventListener('DOMContentLoaded', () => {
     pnAgent.dataset.agentTheme = themeId;
 
     const imgSrc = AGENT_IMAGES[themeId] || AGENT_IMAGES.default;
+
     if (agentAvatarImg) agentAvatarImg.src = imgSrc;
     if (agentBadgeImg) agentBadgeImg.src = imgSrc;
     if (hudAgentIcon) hudAgentIcon.src = imgSrc;
@@ -654,24 +674,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function transitionAgentAfterVisit(portfolioTitle) {
     activeRecommendationId = null;
+
     applyAgentTheme('visited', 'CONCLUÍDO');
+
     agentModePill.textContent = 'ROTA CONCLUÍDA';
     recTag.textContent = 'PORTFÓLIO ACESSADO';
     recTitle.textContent = `${portfolioTitle} // CONCLUÍDO`;
+
     agentMessage.textContent = `Você concluiu a visualização de ${portfolioTitle}. Caso queira comparar outra especialidade — como TI, IA, ADM, Identity Creator ou Design — basta me dizer o que precisa.`;
+
     agentCtaText.textContent = 'Explorar Outras Divisões';
+
     currentAgentAction = () => {
       applyAgentTheme('default', 'ATIVO');
       agentRecommendation.hidden = true;
+
       document.getElementById('portfolios').scrollIntoView({ behavior: 'smooth' });
     };
   }
 
   function setAgentState(enabled) {
     agentEnabled = enabled;
+
     pnAgent.classList.toggle('is-disabled', !enabled);
     toggleAgentHud.classList.toggle('off', !enabled);
+
     agentHudLabel.textContent = enabled ? '.NET AGENTE ON' : '.NET AGENTE OFF';
+
     if (enabled) {
       pnAgent.classList.remove('is-minimized');
     }
@@ -687,66 +716,127 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function analyzeUserIntent(rawQuery) {
     const query = rawQuery.trim().toLowerCase();
+
     if (!query) return;
 
     // 1. Saudações e perguntas gerais sobre quem é / como funciona o portal
-    const greetingWords = ['oi', 'ola', 'olá', 'bom dia', 'boa tarde', 'boa noite', 'eai', 'e aí', 'tudo bem', 'quem e voce', 'quem é você', 'ajuda', 'o que voce faz', 'o que você faz'];
-    if (greetingWords.some((w) => query === w || query.startsWith(w + ' ') || query.includes('quem é você') || query.includes('o que você faz'))) {
+    const greetingWords = [
+      'oi',
+      'ola',
+      'olá',
+      'bom dia',
+      'boa tarde',
+      'boa noite',
+      'eai',
+      'e aí',
+      'tudo bem',
+      'quem e voce',
+      'quem é você',
+      'ajuda',
+      'o que voce faz',
+      'o que você faz'
+    ];
+
+    if (
+      greetingWords.some(
+        (w) =>
+          query === w ||
+          query.startsWith(w + ' ') ||
+          query.includes('quem é você') ||
+          query.includes('o que você faz')
+      )
+    ) {
       activeRecommendationId = null;
+
       applyAgentTheme('default', 'ONLINE');
       agentRecommendation.hidden = false;
+
       agentModePill.textContent = 'ASSISTENTE PADRÓN';
       recTag.textContent = 'VISÃO GERAL DO ECOSSISTEMA';
       recTitle.textContent = '6 Divisões + Hub l.p Social';
+
       agentMessage.textContent =
         'Olá! Eu sou o .Net Agente, assistente de navegação do Padrón .Net. Posso analisar o seu objetivo e indicar a divisão exata entre TI, IA, ADM, Identity Creator, Design ou Formação. Me diga qual projeto ou ideia você quer tirar do papel!';
+
       agentCtaText.textContent = 'Ver Todas as Divisões';
+
       currentAgentAction = () => {
         document.getElementById('portfolios').scrollIntoView({ behavior: 'smooth' });
       };
+
       return;
     }
 
     // 2. Canais sociais e contato
-    const socialWords = ['rede', 'redes', 'social', 'github', 'linkedin', 'behance', 'instagram', 'youtube', 'contato', 'lp', 'falar', 'whatsapp', 'email'];
+    const socialWords = [
+      'rede',
+      'redes',
+      'social',
+      'github',
+      'linkedin',
+      'behance',
+      'instagram',
+      'youtube',
+      'contato',
+      'lp',
+      'falar',
+      'whatsapp',
+      'email'
+    ];
+
     if (socialWords.some((w) => query.includes(w))) {
       activeRecommendationId = 'social';
+
       applyAgentTheme('social', 'SETOR SOCIAL');
       agentRecommendation.hidden = false;
+
       agentModePill.textContent = 'MODO SOCIAL';
       recTag.textContent = 'SETOR RECOMENDADO';
       recTitle.textContent = '03 // l.p Social';
+
       agentMessage.textContent =
         'Para acompanhar atualizações em tempo real, acessar repositórios de código no GitHub, ver publicações profissionais ou entrar em contato direto, tudo está centralizado no hub l.p Social.';
+
       agentCtaText.textContent = 'Ir para l.p Social';
+
       currentAgentAction = () => {
         document.getElementById('social').scrollIntoView({ behavior: 'smooth' });
         setTimeout(() => transitionAgentAfterVisit('l.p Social'), 700);
       };
+
       return;
     }
 
     // 3. Pontuação por palavras-chave nas 6 divisões (suporta combinações)
     const scored = PORTFOLIOS.map((item, idx) => {
       let score = 0;
+
       item.keywords.forEach((kw) => {
         if (query.includes(kw)) score += 2;
       });
+
       return { item, idx, score };
     }).sort((a, b) => b.score - a.score);
 
     const best = scored[0];
     const second = scored[1];
+
     const chosen = best.item;
     const bestIndex = best.idx;
     const maxScore = best.score;
 
     activeRecommendationId = chosen.id;
+
     applyAgentTheme(chosen.id, `MODO ${chosen.short}`);
 
     agentRecommendation.hidden = false;
+
     agentModePill.textContent = `MODO ${chosen.short}`;
-    recTag.textContent = maxScore > 0 ? 'ANÁLISE DE INTENÇÃO // MELHOR MATCH' : 'SUGESTÃO ESTRATÉGICA';
+    recTag.textContent =
+      maxScore > 0
+        ? 'ANÁLISE DE INTENÇÃO // MELHOR MATCH'
+        : 'SUGESTÃO ESTRATÉGICA';
+
     recTitle.textContent = `${chosen.index} — ${chosen.title}`;
 
     if (maxScore > 0 && second && second.score > 0) {
@@ -761,7 +851,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     currentAgentAction = () => {
       document.getElementById('portfolios').scrollIntoView({ behavior: 'smooth' });
+
       setTimeout(() => expandPanel(bestIndex), 420);
+
       setTimeout(() => {
         openPortfolioModal(bestIndex);
         transitionAgentAfterVisit(chosen.title);
@@ -771,6 +863,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   agentForm.addEventListener('submit', (e) => {
     e.preventDefault();
+
     analyzeUserIntent(agentInput.value);
     agentInput.value = '';
   });
@@ -780,11 +873,13 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   agentNextBtn.addEventListener('click', () => {
-    if (typeof currentAgentAction === 'function') currentAgentAction();
+    if (typeof currentAgentAction === 'function') {
+      currentAgentAction();
+    }
   });
 
   // =========================================================
-  // 6. MODAL DE APRESENTAÇÃO INDIVIDUAL (LIMPO: APENAS SAIR + ACESSAR PORTFÓLIO)
+  // 6. MODAL DE APRESENTAÇÃO INDIVIDUAL (COM IMAGEM)
   // =========================================================
   const modal = document.getElementById('portfolio-modal');
   const modalShell = document.getElementById('modal-shell');
@@ -801,9 +896,103 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let currentOpenPortfolio = null;
 
+  function createPortfolioImage(data) {
+    const img = document.createElement('img');
+
+    img.className = 'portfolio-modal-image';
+    img.src = data.imageSrc;
+    img.alt = `${data.title} — ${data.code}`;
+    img.loading = 'eager';
+    img.decoding = 'async';
+
+    img.addEventListener('error', () => {
+      console.error(
+        `[Padrón .Net] Erro ao carregar a imagem da divisão ${data.title}.`,
+        { source: data.imageSrc }
+      );
+      if (modalMediaContainer) {
+        modalMediaContainer.replaceChildren(createPortfolioFallback(data));
+        if (window.lucide) {
+          lucide.createIcons();
+        }
+      }
+    });
+
+    return img;
+  }
+
+  function createPortfolioFallback(data) {
+    const fallback = document.createElement('div');
+
+    fallback.className = 'portfolio-modal-media-fallback';
+
+    fallback.style.cssText = `
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+      background: radial-gradient(
+        circle at 50% 45%,
+        ${data.colors.base}44 0%,
+        #020408 78%
+      );
+    `;
+
+    fallback.innerHTML = `
+      <div style="
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+        border: 2px solid ${data.colors.light};
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: ${data.colors.light};
+        box-shadow: 0 0 36px ${data.colors.base}88;
+        margin-bottom: 1.25rem;
+      ">
+        <i data-lucide="image" style="width:36px;height:36px;"></i>
+      </div>
+
+      <span style="
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-style: italic;
+        font-size: 1.55rem;
+        color: #fff;
+        margin-bottom: 0.35rem;
+      ">
+        ${data.title}
+      </span>
+
+      <span style="
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        letter-spacing: 0.16em;
+        color: ${data.colors.light};
+      ">
+        ${data.code} // IMAGE SLOT
+      </span>
+    `;
+
+    return fallback;
+  }
+
   function openPortfolioModal(index) {
     const data = PORTFOLIOS[index];
-    if (!data) return;
+
+    if (!data || !modal || !modalShell || !modalMediaContainer) {
+      console.error('[Padrón .Net] Não foi possível abrir o modal.', {
+        index,
+        portfolio: data
+      });
+
+      return;
+    }
 
     currentOpenPortfolio = data;
 
@@ -817,57 +1006,67 @@ document.addEventListener('DOMContentLoaded', () => {
     modalTitle.textContent = data.title;
     modalTagline.textContent = data.tagline;
     modalDescription.textContent = data.description;
+
     modalActionLink.setAttribute('href', data.link || '#social');
 
     modalSpecs.innerHTML = data.specs
       .map(
         (item) => `
-        <li>
-          <i data-lucide="${item.icon}"></i>
-          <span>${item.text}</span>
-        </li>
-      `
+          <li>
+            <i data-lucide="${item.icon}"></i>
+            <span>${item.text}</span>
+          </li>
+        `
       )
       .join('');
 
-    if (data.videoSrc) {
-      modalMediaContainer.innerHTML = `<video src="${data.videoSrc}" autoplay loop muted playsinline></video>`;
+    if (data.imageSrc) {
+      modalMediaContainer.replaceChildren(createPortfolioImage(data));
     } else {
-      modalMediaContainer.innerHTML = `
-        <div style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem;text-align:center;background:radial-gradient(circle at 50% 45%, ${data.colors.base}44 0%, #020408 78%);">
-          <div style="width:88px;height:88px;border-radius:50%;border:2px solid ${data.colors.light};display:flex;align-items:center;justify-content:center;color:${data.colors.light};box-shadow:0 0 36px ${data.colors.base}88;margin-bottom:1.25rem;">
-            <i data-lucide="play" style="width:36px;height:36px;"></i>
-          </div>
-          <span style="font-family:var(--font-display);font-weight:700;font-style:italic;font-size:1.55rem;color:#fff;margin-bottom:0.35rem;">
-            ${data.title}
-          </span>
-          <span style="font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.16em;color:${data.colors.light};">
-            ${data.code} // VIDEO SLOT
-          </span>
-        </div>
-      `;
+      modalMediaContainer.replaceChildren(createPortfolioFallback(data));
     }
 
-    if (window.lucide) lucide.createIcons();
+    if (window.lucide) {
+      lucide.createIcons();
+    }
 
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
 
-    if (hasGSAP) {
-      gsap.fromTo(modalShell, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power2.out' });
+    if (hasGSAP && !reducedMotion) {
+      gsap.fromTo(
+        modalShell,
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.3,
+          ease: 'power2.out'
+        }
+      );
     }
   }
 
   function closePortfolioModal() {
+    if (!modal || !modal.classList.contains('is-open')) {
+      return;
+    }
+
+    const portfolioBeingClosed = currentOpenPortfolio;
+
     modal.classList.remove('is-open');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
-    modalMediaContainer.innerHTML = '';
 
-    if (currentOpenPortfolio && activeRecommendationId === currentOpenPortfolio.id) {
-      transitionAgentAfterVisit(currentOpenPortfolio.title);
+    modalMediaContainer.replaceChildren();
+
+    if (
+      portfolioBeingClosed &&
+      activeRecommendationId === portfolioBeingClosed.id
+    ) {
+      transitionAgentAfterVisit(portfolioBeingClosed.title);
     }
+
     currentOpenPortfolio = null;
   }
 
@@ -901,6 +1100,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const addPoints = (pts, targetEl) => {
       score += pts;
+
       if (scoreDisplay) {
         scoreDisplay.textContent = String(score).padStart(4, '0');
       }
@@ -914,23 +1114,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
     marquee.addEventListener('click', (event) => {
       const node = event.target.closest('.game-interactive-node');
+
       if (!node) return;
+
       const pts = Number(node.dataset.points || 100);
       addPoints(pts, node);
     });
 
     const renderArcadeState = () => {
       arcadeTrack.style.animationPlayState = arcadePaused ? 'paused' : 'running';
+
       arcadeToggle.setAttribute('aria-pressed', String(arcadePaused));
+
       arcadeToggle.innerHTML = arcadePaused
         ? '<i data-lucide="play"></i>'
         : '<i data-lucide="pause"></i>';
 
-      if (window.lucide) lucide.createIcons();
+      if (window.lucide) {
+        lucide.createIcons();
+      }
     };
 
     arcadeToggle.addEventListener('click', () => {
       if (reducedMotion) return;
+
       arcadePaused = !arcadePaused;
       renderArcadeState();
     });
@@ -966,6 +1173,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'pointermove',
       (event) => {
         const rect = element.getBoundingClientRect();
+
         element.style.setProperty('--mx', `${event.clientX - rect.left}px`);
         element.style.setProperty('--my', `${event.clientY - rect.top}px`);
       },
@@ -974,13 +1182,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     element.addEventListener('pointerenter', () => {
       if (!reducedMotion && hasGSAP) {
-        gsap.to(element, { y: -2, duration: 0.2, ease: 'power2.out', overwrite: 'auto' });
+        gsap.to(element, {
+          y: -2,
+          duration: 0.2,
+          ease: 'power2.out',
+          overwrite: 'auto'
+        });
       }
     });
 
     element.addEventListener('pointerleave', () => {
       if (!reducedMotion && hasGSAP) {
-        gsap.to(element, { y: 0, duration: 0.28, ease: 'power2.out', overwrite: 'auto' });
+        gsap.to(element, {
+          y: 0,
+          duration: 0.28,
+          ease: 'power2.out',
+          overwrite: 'auto'
+        });
       }
     });
   });
@@ -989,12 +1207,16 @@ document.addEventListener('DOMContentLoaded', () => {
   // 9. RECÁLCULO RESPONSIVO DO SCROLLTRIGGER
   // =========================================================
   let resizeTimer;
+
   window.addEventListener(
     'resize',
     () => {
       window.clearTimeout(resizeTimer);
+
       resizeTimer = window.setTimeout(() => {
-        if (window.ScrollTrigger) ScrollTrigger.refresh();
+        if (window.ScrollTrigger) {
+          ScrollTrigger.refresh();
+        }
       }, 180);
     },
     { passive: true }
